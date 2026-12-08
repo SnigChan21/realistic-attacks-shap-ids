@@ -1,0 +1,60 @@
+{
+  "unsw": {
+    "configs": 72,
+    "esi": [
+      {
+        "model": "rf",
+        "mode": "constrained",
+        "mean": 0.342,
+        "std": 0.011
+      },
+      {
+        "model": "rf",
+        "mode": "unconstrained",
+        "mean": 0.197,
+        "std": 0.007
+      },
+      {
+        "model": "xgb",
+        "mode": "constrained",
+        "mean": 0.289,
+        "std": 0.008
+      },
+      {
+        "model": "xgb",
+        "mode": "unconstrained",
+        "mean": 0.223,
+        "std": 0.001
+      }
+    ]
+  },
+  "cic": {
+    "configs": 72,
+    "esi": [
+      {
+        "model": "rf",
+        "mode": "constrained",
+        "mean": 0.129,
+        "std": 0.008
+      },
+      {
+        "model": "rf",
+        "mode": "unconstrained",
+        "mean": 0.067,
+        "std": 0.004
+      },
+      {
+        "model": "xgb",
+        "mode": "constrained",
+        "mean": 0.242,
+        "std": 0.04
+      },
+      {
+        "model": "xgb",
+        "mode": "unconstrained",
+        "mean": 0.101,
+        "std": 0.005
+      }
+    ]
+  }
+}

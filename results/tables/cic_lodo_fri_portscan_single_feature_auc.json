@@ -1,0 +1,15 @@
+{
+  "duration": 0.7988,
+  "fwd_pkts": 0.72,
+  "bytes_per_s": 0.6707,
+  "init_win_fwd": 0.6563,
+  "dst_port": 0.6187,
+  "bwd_bytes": 0.6181,
+  "bwd_pkts": 0.6118,
+  "init_win_bwd": 0.6116,
+  "pkt_ratio": 0.6046,
+  "fwd_bytes": 0.5284,
+  "fwd_bpp": 0.5113,
+  "syn_count": 0.5108,
+  "fwd_pkt_len_max": 0.5012
+}

@@ -1,0 +1,208 @@
+{
+ "cic_temporal": {
+  "train": 184993,
+  "test": 68066,
+  "test_attacks": 10630,
+  "train_classes": [
+   "BENIGN",
+   "Bot",
+   "DDoS",
+   "DoS GoldenEye",
+   "DoS Hulk",
+   "DoS Slowhttptest",
+   "DoS slowloris",
+   "FTP Patator",
+   "Infiltration",
+   "PortScan",
+   "SSH Patator",
+   "Web Attack Brute Force",
+   "Web Attack Sql Injection",
+   "Web Attack XSS"
+  ],
+  "test_classes": {
+   "BENIGN": 57436,
+   "DoS GoldenEye": 4471,
+   "DDoS": 2618,
+   "PortScan": 1913,
+   "SSH Patator": 1212,
+   "Bot": 401,
+   "Heartbleed": 11,
+   "Infiltration": 4
+  }
+ },
+ "cic_lodo_tue": {
+  "train": 209544,
+  "test": 43515,
+  "test_attacks": 7472,
+  "train_classes": [
+   "BENIGN",
+   "Bot",
+   "DDoS",
+   "DoS GoldenEye",
+   "DoS Hulk",
+   "DoS Slowhttptest",
+   "DoS slowloris",
+   "Heartbleed",
+   "Infiltration",
+   "PortScan",
+   "Web Attack Brute Force",
+   "Web Attack Sql Injection",
+   "Web Attack XSS"
+  ],
+  "test_classes": {
+   "BENIGN": 36043,
+   "FTP Patator": 4259,
+   "SSH Patator": 3213
+  }
+ },
+ "cic_lodo_wed": {
+  "train": 186653,
+  "test": 66406,
+  "test_attacks": 31608,
+  "train_classes": [
+   "BENIGN",
+   "Bot",
+   "DDoS",
+   "FTP Patator",
+   "Infiltration",
+   "PortScan",
+   "SSH Patator",
+   "Web Attack Brute Force",
+   "Web Attack Sql Injection",
+   "Web Attack XSS"
+  ],
+  "test_classes": {
+   "BENIGN": 34798,
+   "DoS Hulk": 16732,
+   "DoS GoldenEye": 5000,
+   "DoS Slowhttptest": 5000,
+   "DoS slowloris": 4865,
+   "Heartbleed": 11
+  }
+ },
+ "cic_lodo_thu_am": {
+  "train": 237168,
+  "test": 15891,
+  "test_attacks": 2134,
+  "train_classes": [
+   "BENIGN",
+   "Bot",
+   "DDoS",
+   "DoS GoldenEye",
+   "DoS Hulk",
+   "DoS Slowhttptest",
+   "DoS slowloris",
+   "FTP Patator",
+   "Heartbleed",
+   "Infiltration",
+   "PortScan",
+   "SSH Patator"
+  ],
+  "test_classes": {
+   "BENIGN": 13757,
+   "Web Attack Brute Force": 1464,
+   "Web Attack XSS": 649,
+   "Web Attack Sql Injection": 21
+  }
+ },
+ "cic_lodo_thu_pm": {
+  "train": 231408,
+  "test": 21651,
+  "test_attacks": 36,
+  "train_classes": [
+   "BENIGN",
+   "Bot",
+   "DDoS",
+   "DoS GoldenEye",
+   "DoS Hulk",
+   "DoS Slowhttptest",
+   "DoS slowloris",
+   "FTP Patator",
+   "Heartbleed",
+   "PortScan",
+   "SSH Patator",
+   "Web Attack Brute Force",
+   "Web Attack Sql Injection",
+   "Web Attack XSS"
+  ],
+  "test_classes": {
+   "BENIGN": 21615,
+   "Infiltration": 36
+  }
+ },
+ "cic_lodo_fri_am": {
+  "train": 234997,
+  "test": 18062,
+  "test_attacks": 1910,
+  "train_classes": [
+   "BENIGN",
+   "DDoS",
+   "DoS GoldenEye",
+   "DoS Hulk",
+   "DoS Slowhttptest",
+   "DoS slowloris",
+   "FTP Patator",
+   "Heartbleed",
+   "Infiltration",
+   "PortScan",
+   "SSH Patator",
+   "Web Attack Brute Force",
+   "Web Attack Sql Injection",
+   "Web Attack XSS"
+  ],
+  "test_classes": {
+   "BENIGN": 16152,
+   "Bot": 1910
+  }
+ },
+ "cic_lodo_fri_portscan": {
+  "train": 232602,
+  "test": 20457,
+  "test_attacks": 9018,
+  "train_classes": [
+   "BENIGN",
+   "Bot",
+   "DDoS",
+   "DoS GoldenEye",
+   "DoS Hulk",
+   "DoS Slowhttptest",
+   "DoS slowloris",
+   "FTP Patator",
+   "Heartbleed",
+   "Infiltration",
+   "SSH Patator",
+   "Web Attack Brute Force",
+   "Web Attack Sql Injection",
+   "Web Attack XSS"
+  ],
+  "test_classes": {
+   "BENIGN": 11439,
+   "PortScan": 9018
+  }
+ },
+ "cic_lodo_fri_ddos": {
+  "train": 231284,
+  "test": 21775,
+  "test_attacks": 12746,
+  "train_classes": [
+   "BENIGN",
+   "Bot",
+   "DoS GoldenEye",
+   "DoS Hulk",
+   "DoS Slowhttptest",
+   "DoS slowloris",
+   "FTP Patator",
+   "Heartbleed",
+   "Infiltration",
+   "PortScan",
+   "SSH Patator",
+   "Web Attack Brute Force",
+   "Web Attack Sql Injection",
+   "Web Attack XSS"
+  ],
+  "test_classes": {
+   "DDoS": 12746,
+   "BENIGN": 9029
+  }
+ }
+}

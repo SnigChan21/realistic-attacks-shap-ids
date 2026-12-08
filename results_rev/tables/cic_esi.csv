@@ -1,0 +1,13 @@
+dataset,model,mode,seed,esi
+cic,rf,constrained,0,0.12029628878726695
+cic,rf,constrained,1,0.12805061586438082
+cic,rf,constrained,2,0.13717965994749381
+cic,rf,unconstrained,0,0.062127119722018564
+cic,rf,unconstrained,1,0.07066810462717532
+cic,rf,unconstrained,2,0.0681833015813822
+cic,xgb,constrained,0,0.267569402829959
+cic,xgb,constrained,1,0.2621350042167384
+cic,xgb,constrained,2,0.19543709162926248
+cic,xgb,unconstrained,0,0.10420550139941398
+cic,xgb,unconstrained,1,0.09548228428488992
+cic,xgb,unconstrained,2,0.10433030094286733

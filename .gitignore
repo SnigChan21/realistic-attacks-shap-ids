@@ -1,4 +1,5 @@
-data/
+data/raw/
+data/processed/
 models/
 __pycache__/
 *.pyc
@@ -8,3 +9,5 @@ paper/*.bbl
 paper/*.blg
 paper/*.out
 results/tables/chunks/
+results_rev/chunks/adv_*.npz
+logs/

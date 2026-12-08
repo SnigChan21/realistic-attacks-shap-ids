@@ -1,0 +1,66 @@
+{
+ "model_features": [
+  "duration",
+  "fwd_pkts",
+  "bwd_pkts",
+  "fwd_bytes",
+  "bwd_bytes",
+  "fwd_pkt_len_max",
+  "syn_count",
+  "dst_port",
+  "init_win_fwd",
+  "init_win_bwd",
+  "fwd_bpp",
+  "pkt_ratio",
+  "bytes_per_s"
+ ],
+ "model_feature_roles": {
+  "duration": "controllable",
+  "fwd_pkts": "controllable",
+  "bwd_pkts": "fixed",
+  "fwd_bytes": "controllable",
+  "bwd_bytes": "fixed",
+  "fwd_pkt_len_max": "controllable",
+  "syn_count": "fixed",
+  "dst_port": "fixed",
+  "init_win_fwd": "controllable",
+  "init_win_bwd": "fixed",
+  "fwd_bpp": "derived",
+  "pkt_ratio": "derived",
+  "bytes_per_s": "derived"
+ },
+ "role_counts": {
+  "controllable": 5,
+  "fixed": 5,
+  "derived": 3
+ },
+ "split": "leave-one-day-out: Friday-WorkingHours-Afternoon-PortScan held out",
+ "clean_rows": {
+  "train": 232602,
+  "test": 20457
+ },
+ "attack_share": {
+  "train": 0.2404,
+  "test": 0.4408
+ },
+ "class_counts_train": {
+  "BENIGN": 176696,
+  "DoS Hulk": 16732,
+  "DDoS": 12746,
+  "DoS GoldenEye": 5000,
+  "DoS Slowhttptest": 5000,
+  "DoS slowloris": 4865,
+  "FTP Patator": 4259,
+  "SSH Patator": 3213,
+  "Bot": 1910,
+  "Web Attack Brute Force": 1464,
+  "Web Attack XSS": 649,
+  "Infiltration": 36,
+  "Web Attack Sql Injection": 21,
+  "Heartbleed": 11
+ },
+ "class_counts_test": {
+  "BENIGN": 11439,
+  "PortScan": 9018
+ }
+}
