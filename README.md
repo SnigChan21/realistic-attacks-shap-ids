@@ -120,3 +120,35 @@ Reproducibility checks performed for v2.0:
 ## 6. Credits, licence and AI disclosure
 
 MIT licence (see `LICENSE`). The constraint schemas are adapted from the open-source FEINT repository (https://github.com/rakshit-737/feint-adversarial-ids, MIT licence). The datasets are UNSW-NB15 (Moustafa and Slay, 2015) and CIC-IDS2017 (Sharafaldin et al., 2018). The authors used Claude (Anthropic) for coding and experiment assistance and verified all code and results.
+
+## Post-acceptance analyses (release v2.1)
+
+Release v2.1 adds the statistics requested in the final review round. No attacks were rerun. All
+numbers are computed from saved per-flow records: `results_rev/chunks/` (release v2.0) for most
+tables, and `results/tables/unsw_nosttl_all_seeds_per_flow_results.csv.gz` for the two no-TTL tables
+(`nosttl_summary.csv`, `nosttl_paired.csv`).
+
+```
+cd src_rev
+pip install statsmodels pyarrow
+NBOOT=2000 python stats_accept.py      # evasion-rate CIs, seed-aware mixed models, equivalence checks
+NBOOT=2000 python stats_accept2.py     # envelope evasion, fixed-query vs best-of-100, bounded metrics, no-TTL
+python make_tables_accept.py <out_dir> <dir_with_accepted_tables>   # LaTeX tables
+```
+
+Outputs (`results_rev/tables_accept/`):
+
+| File | Content |
+|------|---------|
+| `evasion_ci.csv` | Evasion rate with 95% two-stage cluster-bootstrap CI for every search variant (Tables 4 and 13) |
+| `equal_budget_mixed.csv` | Constrained vs. unconstrained drift: seed-adjusted geometric-mean ratio, 95% CI, mixed-model p (t test, 2 df), Holm |
+| `bounded_metrics_mixed.csv` | Same for top-5 overlap, rank correlation and reachable-drift share |
+| `success_matched_equivalence.csv` | Flows that evade under both modes: mixed-model ratio and 90% CI for the equivalence check |
+| `extras_mixed.csv` | Evaded vs. non-evaded flows within a mode (mixed model) |
+| `budget_envelope.csv` | Budget-enforced evasion and its lower bound from nested budgets |
+| `fixedq_vs_best100.csv` | Fixed-query search vs. query-matched random baseline (Table 15) |
+| `nosttl_summary.csv`, `nosttl_paired.csv` | UNSW-NB15 without source TTL, all metrics (Table 16) |
+
+Mixed models: random intercept for the trained detector (seed); paired comparisons use the per-flow log
+ratio with an offset of 1% of the pooled median; bounded measures use per-flow differences; REML,
+Powell optimiser; p-values from t tests with (detectors - 1) = 2 degrees of freedom.

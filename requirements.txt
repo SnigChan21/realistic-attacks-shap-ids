@@ -6,3 +6,5 @@ scipy==1.17.1
 shap==0.52.0
 xgboost==3.4.1
 matplotlib==3.10.8
+statsmodels==0.15.0
+pyarrow==27.0.0
