@@ -51,7 +51,7 @@ results_rev/figures/     figures of the revised paper
 
 ## 3. Reproducing v2.0
 
-Environment: Python 3.11+, packages pinned in `requirements.txt`. scikit-learn 1.8.0 is required to reproduce the RF results exactly. CPU only (2 cores are enough). Set `OMP_NUM_THREADS=1`.
+Environment: Python 3.12+, packages pinned in `requirements.txt`. scikit-learn 1.8.0 is required to reproduce the RF results exactly. CPU only (2 cores are enough). Set `OMP_NUM_THREADS=1`.
 
 Data: put `UNSW_NB15_training-set.csv`, `UNSW_NB15_testing-set.csv` (official partitions) and `MachineLearningCSV.zip` (CIC-IDS2017) into the folder given by `RAW`/`ZIP` in `src/preprocess_*.py`.
 
